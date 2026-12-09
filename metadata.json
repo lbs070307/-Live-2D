@@ -1,0 +1,8 @@
+{
+  "name": "Remix 圣诞奇境 · Live 2D",
+  "description": "将水彩圣诞贺卡转化为可交互的 Live 2D 实时动态场景，支持视差深度、骨骼微动、物理摆动、雪花风场与节日音乐盒。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
